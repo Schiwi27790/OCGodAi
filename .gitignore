@@ -1,0 +1,36 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+out/
+*.apk
+*.aab
+
+# Local / secrets
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+
+# Logs / temp
+*.log
+tmp/
+.tmp_*/
