@@ -1,4 +1,4 @@
-# Opencode
+# OCGodAi
 
 General-purpose workspace repo for reusable projects, notes, and tooling.
 
